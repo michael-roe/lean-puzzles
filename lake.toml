@@ -1,0 +1,7 @@
+[package]
+name = "puzzle_sqrt"
+version = "0.1.0"
+defaultTargets = ["puzzle_sqrt"]
+
+[require]
+mathlib = {git = "https://github.com/leanprover-community/mathlib4.git", rev = "v4.28.0"}
